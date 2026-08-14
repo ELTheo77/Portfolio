@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Teo Leahu | Things I Build for Fun</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#14140f;
+    --paper:#ffffff;
+    --green:#0b7a3e;
+    --marker:#ffe86b;
+    --meta:#6b6b66;
+    --rule:#e2e0da;
+    --mono:"SF Mono","Cascadia Code",Consolas,"Liberation Mono",monospace;
+    --serif:"EB Garamond",Georgia,"Times New Roman",serif;
+  }
+  *{box-sizing:border-box;}
+  body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--serif);font-size:16.5px;line-height:1.55;}
+  .page{max-width:720px;margin:0 auto;padding:26px 22px 56px;}
+
+  /* the one thing inherited from the cursed resume: a ticker strip, held still */
+  .ticker{background:var(--ink);color:var(--paper);font-family:var(--mono);font-size:10.5px;
+    letter-spacing:.14em;text-transform:uppercase;padding:8px 14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+  .ticker b{color:var(--marker);font-weight:normal;}
+
+  header.top{display:flex;justify-content:space-between;align-items:baseline;gap:14px;margin:22px 0 6px;flex-wrap:wrap;}
+  .name{font-weight:700;font-size:17px;letter-spacing:.01em;}
+  .links{font-family:var(--mono);font-size:11.5px;}
+  .links a{color:var(--green);text-decoration:none;border-bottom:1px solid var(--rule);margin-left:14px;}
+  .links a:hover,.links a:focus-visible{border-bottom-color:var(--green);outline:none;}
+
+  /* in-text links match the top ones */
+  .card a,.lab-section a,.also a{color:var(--green);text-decoration:none;border-bottom:1px solid var(--rule);}
+  .card a:hover,.card a:focus-visible,.lab-section a:hover,.also a:hover{border-bottom-color:var(--green);outline:none;}
+
+  h1{font-size:44px;line-height:1.04;font-weight:700;margin:26px 0 10px;letter-spacing:-.01em;}
+  .thesis{font-size:19px;font-style:italic;margin:0 0 14px;}
+  .thesis .hl{background:var(--marker);padding:0 3px;font-style:italic;}
+
+  .card{border-top:1px solid var(--rule);padding:26px 0 24px;position:relative;}
+  .card::before{content:"";position:absolute;top:-1px;left:0;width:34px;height:3px;background:var(--green);}
+  .hook{font-size:22.5px;font-weight:700;line-height:1.2;margin:0 0 7px;}
+  .meta{font-family:var(--mono);font-size:11px;color:var(--meta);letter-spacing:.03em;margin:0 0 12px;}
+  .meta span{white-space:nowrap;}
+  .meta .sep{color:var(--rule);margin:0 7px;}
+  .card p{margin:0 0 12px;}
+  .load{font-family:var(--mono);font-size:11px;letter-spacing:.05em;margin-top:4px;}
+  .load .lab{color:var(--green);text-transform:uppercase;margin-right:8px;}
+  .load .fact{background:var(--marker);padding:2px 5px;}
+
+  .lab-section{border-top:1px solid var(--rule);padding:22px 0 8px;}
+  .lab-section .line{font-family:var(--mono);font-size:11.5px;line-height:1.9;color:var(--ink);}
+  .lab-section .tag{color:var(--green);text-transform:uppercase;letter-spacing:.08em;margin-right:8px;}
+
+  .also{border-top:1px solid var(--rule);padding:22px 0 8px;position:relative;}
+  .also::before{content:"";position:absolute;top:-1px;left:0;width:34px;height:3px;background:var(--green);}
+  .also h2{font-size:22.5px;font-weight:700;line-height:1.2;margin:0 0 10px;}
+  .also p{margin:0 0 10px;}
+
+  footer{border-top:1px solid var(--rule);margin-top:26px;padding-top:18px;}
+  footer .closer{font-style:italic;font-size:17px;margin:0 0 10px;}
+  footer .links{margin:0;}
+  footer .links a{margin:0 14px 0 0;}
+
+  @media (max-width:520px){
+    h1{font-size:34px;}
+    .hook{font-size:20px;}
+    .meta{white-space:normal;}
+  }
+  @media print{
+    .ticker{-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+    .load .fact,.thesis .hl{-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+    .card{break-inside:avoid;}
+    body{font-size:14.5px;}
+    h1{font-size:36px;}
+  }
+</style>
+</head>
+<body>
+<div class="ticker">DATA SCIENTIST, BUCHAREST <b>&middot;</b> I DIDN'T KNOW WHAT TO WRITE HERE, BUT THE PAGE LOOKS BETTER WITH A HEADER</div>
+<div class="page">
+
+  <header class="top">
+    <div class="name">Teodor Filip Leahu</div>
+    <nav class="links">
+      <a href="https://github.com/ELTheo77">GitHub</a>
+      <a href="https://www.linkedin.com/in/teo-leahu/">LinkedIn</a>
+      <a href="mailto:teodor.filip.leahu@gmail.com">Email</a>
+    </nav>
+  </header>
+
+  <h1>Things I Build for Fun</h1>
+  <p class="thesis"><span class="hl">TL;DR:</span> a curious quant who models real data from everyday life and loves weird problems.</p>
+
+  <section class="card">
+    <h2 class="hook">Perfectly balanced LaserTag teams.</h2>
+    <p class="meta"><span>Python, Google Sheets</span><span class="sep">|</span><span>2025</span></p>
+    <p>If you've ever had regular LaserTag matches with the same group of people, you probably know that photos of every game's rankings usually end up on the groupchat. So what else can you do at 2 am before your birthday, other than gathering said data, structuring it, and building a 'skill level' model that also accounts for synergy between players and improvement over time? After using it to assign the 12 players into teams, I received compliments from the location host - "most balanced teams I've ever seen."</p>
+    <p>First game results with said teams: <a href="https://drive.google.com/file/d/1vAPMHMPZdIQBkFLjJ6A6jN9yoKvl2aP6/view?usp=sharing">here</a>.</p>
+    <p class="load"><span class="lab">Recipe</span><span class="fact">a regressor, graph theory &amp; a lil' bit of time series</span></p>
+  </section>
+
+  <section class="card">
+    <h2 class="hook">A 26-page paper on a board game's first two moves.</h2>
+    <p class="meta"><span>Python, LaTeX, a pen &amp; paper</span><span class="sep">|</span><span>2026</span></p>
+    <p>Have you ever wondered what would be the optimal placement of the two initial settlements in <i>The Settlers of Catan</i>? Or if there was even any way to calculate that? I have. For a little <i>too</i> long, I might add. What came out of the rabbit hole was a 26-page paper describing a hypothesized function with eight parameters that evaluates the initial two-settlement portfolios. I'm still trying to get my hands on a large-enough dataset in order to calibrate the weights and evaluate my model.</p>
+    <p>You can find the current paper <a href="https://drive.google.com/file/d/1zrkpwzcJq638clDLkRkEx1goDBCB0hjY/view?usp=sharing">here</a>. Once completed, I'm planning to submit it to the IEEE Conference on Games and AIIDE.</p>
+    <p>Also <a href="https://github.com/ELTheo77/tikz-catan">here's</a> a custom LaTeX package for board visualizations in case you ever want to write a paper related to <i>The Settlers of Catan</i>.</p>
+    <p class="load"><span class="lab">Recipe</span><span class="fact">probability theory, game theory, graph theory... so many theories... &amp; risk analysis</span></p>
+    <p class="load"><span class="lab">In the lab</span>empirical weight calibration, game chat sentiment analysis</p>
+  </section>
+
+  <section class="card">
+    <h2 class="hook">JARVIS on steroids.</h2>
+    <p class="meta"><span>Supabase, Railway, Vercel, Claude, Voyage, Express.js, TypeScript</span><span class="sep">|</span><span>2025&ndash;26</span></p>
+    <p>JARVIS started from a simple idea. I used to have a WhatsApp group with myself where I saved documents and wrote stuff down during the day (to-do lists, ideas, quotes, links etc.). The problem with such a solution is that it is stale - nothing in there matters until you go back and sort the information and act upon it.</p>
+    <p>So I built a "Second Brain" - I write stuff down the same way and the agent automatically sorts the information, labels it for easy retrieval, and takes action (adds to-do items to my list, saves events in calendar, adds links to relevant topics/projects etc.).</p>
+    <p>But why stop there? Fast forward to the present day, JARVIS can read my notifications and emails, automatically act upon them, and notify me about what looks important and I might have missed. And much much more. In short, JARVIS.</p>
+    <p class="load"><span class="lab">Recipe</span><span class="fact">agentic system with paranoid guardrails and a proprietary state of the art memory system</span></p>
+  </section>
+
+  <section class="card">
+    <h2 class="hook">Red-teaming a "perfect" proctoring system.</h2>
+    <p class="meta"><span>Python, Bash</span><span class="sep">|</span><span>2026</span></p>
+    <p>Successful. I will not elaborate.</p>
+    <p class="load"><span class="lab">Recipe</span><span class="fact">secret hehe</span></p>
+  </section>
+
+  <section class="card">
+    <h2 class="hook">Predicting an airport gate at 3 am.</h2>
+    <p class="meta"><span>two airport departure screens</span><span class="sep">|</span><span>3 am</span></p>
+    <p>If you ever arrived early at an airport and found that your luggage drop-off gate wasn't on the board yet, you definitely know <b>"the sigh"</b>. You realize that you have to stand around and keep glancing at the departure screens, then you have to rush to the drop-off counter to catch an early spot in the queue (along with 100 more people) - or not, and stand in that queue for ages. The same queue will translate into the security queue and lead to more waiting. <b><i>Sigh.</i></b></p>
+    <p>So one night at 3am, before a family flight, I decided to try my luck at guessing the drop-off counter. There were two screens listing departure flights and ours wasn't assigned to any gate range yet. First, I noticed that one screen had a lot of random destinations and carriers (so charters), while the other had a few established airlines. The established side used exactly three gate ranges. There was no clear pattern related to destinations, however, I noticed that one gate range had only airlines that originated from German-speaking countries. We were flying Austrian, so I decided to trust that signal and check my prediction. I walked our family over to one of the counters in the range and they confirmed my theory - those were the Lufthansa Group drop-offs. We were first in queue, got through security fast, and enjoyed an extra hour in the lounge instead of standing around for ages. <b><i>Chef's kiss.</i></b></p>
+    <p class="load"><span class="lab">Recipe</span><span class="fact">a bored brain and sheer disdain for queues</span></p>
+  </section>
+
+  <section class="also">
+    <h2>Other things I do for fun</h2>
+    <p>
+      <ul>
+        <li>Competitive Magic: The Gathering</li>
+        <li>Basketball</li>
+        <li>Reading (Asimov's Foundation and Robot series, Antifragile, Four Ways of Thinking)</li>
+        <li>Boardgames</li>
+      </ul>
+    </p>
+  </section>
+
+  <footer>
+    <p class="closer">May the Force be with you.</p>
+    <nav class="links">
+      <a href="https://github.com/ELTheo77">github.com/ELTheo77</a>
+      <a href="https://www.linkedin.com/in/teo-leahu/">linkedin.com/in/teo-leahu</a>
+    </nav>
+  </footer>
+
+</div>
+</body>
+</html>
