@@ -47,6 +47,7 @@
   .meta span{white-space:nowrap;}
   .meta .sep{color:var(--rule);margin:0 7px;}
   .card p{margin:0 0 12px;}
+  .card p:not(.meta):not(.load){text-align:justify;hyphens:auto;}
   .load{font-family:var(--mono);font-size:11px;letter-spacing:.05em;margin-top:4px;}
   .load .lab{color:var(--green);text-transform:uppercase;margin-right:8px;}
   .load .fact{background:var(--marker);padding:2px 5px;}
@@ -69,6 +70,9 @@
     h1{font-size:34px;}
     .hook{font-size:20px;}
     .meta{white-space:normal;}
+    .meta span{white-space:normal;}
+    .ticker{white-space:normal;overflow:visible;text-overflow:clip;line-height:1.7;}
+    .card p:not(.meta):not(.load){text-align:left;}
   }
   @media print{
     .ticker{-webkit-print-color-adjust:exact;print-color-adjust:exact;}
@@ -104,14 +108,14 @@
   </section>
 
   <section class="card">
-    <h2 class="hook">A 26-page paper on a board game's first two moves.</h2>
+    <h2 class="hook">A 39-page paper on a board game's first two moves.</h2>
     <p class="meta"><span>Python, LaTeX, a pen &amp; paper</span><span class="sep">|</span><span>2026</span></p>
-    <p>Have you ever wondered what would be the optimal placement of the two initial settlements in <i>The Settlers of Catan</i>? Or if there was even any way to calculate that? I have. For a little <i>too</i> long, I might add. What came out of the rabbit hole was a 26-page paper describing a hypothesized function with eight parameters that evaluates the initial two-settlement portfolios. I'm still trying to get my hands on a large-enough dataset in order to calibrate the weights and evaluate my model.</p>
-    <p>You can find the current paper <a href="https://drive.google.com/file/d/1zrkpwzcJq638clDLkRkEx1goDBCB0hjY/view?usp=sharing">here</a>. Once completed, I'm planning to submit it to the IEEE Conference on Games and AIIDE.</p>
+    <p>Have you ever wondered what would be the optimal placement of the two initial settlements in <i>The Settlers of Catan</i>? Or if there was even any way to calculate that? I have. For a little <i>too</i> long, I might add. What came out of the rabbit hole was a 39-page paper describing a hypothesized function with eight parameters that evaluates the initial two-settlement portfolios. I'm still trying to get my hands on a large-enough dataset in order to calibrate the weights and evaluate my model.</p>
+    <p>Current paper available upon request (taken down until thesis defense). Once completed, I'm planning to submit it to the IEEE Conference on Games and AIIDE.</p>
     <p>Also <a href="https://github.com/ELTheo77/tikz-catan">here's</a> a custom LaTeX package for board visualizations in case you ever want to write a paper related to <i>The Settlers of Catan</i>.</p>
     <p class="load"><span class="lab">Recipe</span><span class="fact">probability theory, game theory, graph theory... so many theories... &amp; risk analysis</span></p>
     <p class="load"><span class="lab">In the lab</span>empirical weight calibration, game chat sentiment analysis</p>
-  </section>
+  </section> 
 
   <section class="card">
     <h2 class="hook">JARVIS on steroids.</h2>
@@ -120,12 +124,16 @@
     <p>So I built a "Second Brain" - I write stuff down the same way and the agent automatically sorts the information, labels it for easy retrieval, and takes action (adds to-do items to my list, saves events in calendar, adds links to relevant topics/projects etc.).</p>
     <p>But why stop there? Fast forward to the present day, JARVIS can read my notifications and emails, automatically act upon them, and notify me about what looks important and I might have missed. And much much more. In short, JARVIS.</p>
     <p class="load"><span class="lab">Recipe</span><span class="fact">agentic system with paranoid guardrails and a proprietary state of the art memory system</span></p>
+    <p class="load"><span class="lab">In the lab</span>currently working on a sanitized version of the repo to safely showcase the architecture</p>
+    <p class="meta"><span>-- private repo due to the nature of the project; demo available upon request</span></p>
   </section>
 
   <section class="card">
     <h2 class="hook">Red-teaming a "perfect" proctoring system.</h2>
     <p class="meta"><span>Python, Bash</span><span class="sep">|</span><span>2026</span></p>
-    <p>Successful. I will not elaborate.</p>
+    <p>Formal challenge from the owner: successfully broke it; disclosed the findings; won.</p>
+    <p>I will not elaborate.</p>
+    <p>Might brag once fixes are implemented.</p>
     <p class="load"><span class="lab">Recipe</span><span class="fact">secret hehe</span></p>
   </section>
 
@@ -139,22 +147,16 @@
 
   <section class="also">
     <h2>Other things I do for fun</h2>
-    <p>
       <ul>
         <li>Competitive Magic: The Gathering</li>
         <li>Basketball</li>
         <li>Reading (Asimov's Foundation and Robot series, Antifragile, Four Ways of Thinking)</li>
         <li>Boardgames</li>
       </ul>
-    </p>
   </section>
 
   <footer>
     <p class="closer">May the Force be with you.</p>
-    <nav class="links">
-      <a href="https://github.com/ELTheo77">github.com/ELTheo77</a>
-      <a href="https://www.linkedin.com/in/teo-leahu/">linkedin.com/in/teo-leahu</a>
-    </nav>
   </footer>
 
 </div>
