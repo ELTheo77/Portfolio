@@ -97,7 +97,7 @@
   </header>
 
   <h1>Things I Build for Fun</h1>
-  <p class="thesis"><span class="hl">TL;DR:</span> a curious quant who models real data from everyday life and loves weird problems.</p>
+  <p class="thesis"><span class="hl">TL;DR:</span> a curious person who models real data from everyday life and loves weird problems.</p>
 
   <section class="card">
     <h2 class="hook">Perfectly balanced LaserTag teams.</h2>
@@ -110,20 +110,22 @@
   <section class="card">
     <h2 class="hook">A 39-page paper on a board game's first two moves.</h2>
     <p class="meta"><span>Python, LaTeX, a pen &amp; paper</span><span class="sep">|</span><span>2026</span></p>
-    <p>Have you ever wondered what would be the optimal placement of the two initial settlements in <i>The Settlers of Catan</i>? Or if there was even any way to calculate that? I have. For a little <i>too</i> long, I might add. What came out of the rabbit hole was a 39-page paper describing a hypothesized function with eight parameters that evaluates the initial two-settlement portfolios. I'm still trying to get my hands on a large-enough dataset in order to calibrate the weights and evaluate my model.</p>
-    <p>Current paper available upon request (taken down until thesis defense). Once completed, I'm planning to submit it to the IEEE Conference on Games and AIIDE.</p>
+    <p>Have you ever wondered what would be the optimal placement of the two initial settlements in <i>The Settlers of Catan</i>? Or if there was even any way to calculate that? I have. For a little <i>too</i> long, I might add.</p>
+    <p>What came out of the rabbit hole was my bachelor's thesis describing a scoring function with eight features that evaluates the initial two-settlement portfolios. And it turns out those first two moves can tell you quite a bit about how the game ends.</p>
+    <p>Paper available upon request. I'm planning to adapt it and submit it to the IEEE Conference on Games and AIIDE.</p>
     <p>Also <a href="https://github.com/ELTheo77/tikz-catan">here's</a> a custom LaTeX package for board visualizations in case you ever want to write a paper related to <i>The Settlers of Catan</i>.</p>
     <p class="load"><span class="lab">Recipe</span><span class="fact">probability theory, game theory, graph theory... so many theories... &amp; risk analysis</span></p>
-    <p class="load"><span class="lab">In the lab</span>empirical weight calibration, game chat sentiment analysis</p>
+    <p class="load"><span class="lab">In the lab</span>game chat sentiment analysis</p>
   </section> 
 
   <section class="card">
     <h2 class="hook">JARVIS on steroids.</h2>
     <p class="meta"><span>Supabase, Railway, Vercel, Claude, Voyage, Express.js, TypeScript</span><span class="sep">|</span><span>2025&ndash;26</span></p>
     <p>JARVIS started from a simple idea. I used to have a WhatsApp group with myself where I saved documents and wrote stuff down during the day (to-do lists, ideas, quotes, links etc.). The problem with such a solution is that it is stale - nothing in there matters until you go back and sort the information and act upon it.</p>
-    <p>So I built a "Second Brain" - I write stuff down the same way and the agent automatically sorts the information, labels it for easy retrieval, and takes action (adds to-do items to my list, saves events in calendar, adds links to relevant topics/projects etc.).</p>
-    <p>But why stop there? Fast forward to the present day, JARVIS can read my notifications and emails, automatically act upon them, and notify me about what looks important and I might have missed. And much much more. In short, JARVIS.</p>
-    <p class="load"><span class="lab">Recipe</span><span class="fact">agentic system with paranoid guardrails and a proprietary state of the art memory system</span></p>
+    <p>So I built a "Second Brain" - cliché, I know, but bear with me - I write stuff down the same way and the agent automatically sorts the information, labels it for easy retrieval, and takes action (adds to-do items to my list, saves events in calendar, adds links to relevant topics/projects etc.). But why stop there? Fast forward to the present day, JARVIS can read my notifications and emails, automatically act upon them, and notify me about what looks important and I might have missed. And much much more. In short, JARVIS.</p>
+    <p>At this point you might be wondering <i>"How is this different from the dozens of other tools that do the exact same thing?"</i> Glad you asked! How many times have you been frustrated that your agent of choice couldn't grasp the notion of time? Or that it started making assumptions about things in your life on its own?</p>
+    <p>Rather than storing memories as a collection of disconnected facts, JARVIS organizes them around what I call "open loops." Take a job application, for instance. Every new development is recorded as a timestamped entry in the same loop, which keeps track of whether the process is still ongoing and whose action it's waiting on. So instead of just remembering that I applied for a job, JARVIS knows where I am in the application process, what has happened since, and whether there's anything I need to do about it. If I planned a trip two months ago, it doesn't assume I went just because the date has passed. It asks.</p>
+    <p class="load"><span class="lab">Recipe</span><span class="fact">agentic system with paranoid guardrails and a custom memory system</span></p>
     <p class="load"><span class="lab">In the lab</span>currently working on a sanitized version of the repo to safely showcase the architecture</p>
     <p class="meta"><span>-- private repo due to the nature of the project; demo available upon request</span></p>
   </section>
@@ -131,17 +133,17 @@
   <section class="card">
     <h2 class="hook">Red-teaming a "perfect" proctoring system.</h2>
     <p class="meta"><span>Python, Bash</span><span class="sep">|</span><span>2026</span></p>
-    <p>Formal challenge from the owner: successfully broke it; disclosed the findings; won.</p>
-    <p>I will not elaborate.</p>
+    <p>Formal challenge from the owner.</p>
+    <p>Successfully broke it and disclosed the findings.</p>
     <p>Might brag once fixes are implemented.</p>
     <p class="load"><span class="lab">Recipe</span><span class="fact">secret hehe</span></p>
   </section>
 
   <section class="card">
-    <h2 class="hook">Predicting an airport gate at 3 am.</h2>
+    <h2 class="hook">Predicting an airport check-in counter at 3 am.</h2>
     <p class="meta"><span>two airport departure screens</span><span class="sep">|</span><span>3 am</span></p>
-    <p>If you ever arrived early at an airport and found that your luggage drop-off gate wasn't on the board yet, you definitely know <b>"the sigh"</b>. You realize that you have to stand around and keep glancing at the departure screens, then you have to rush to the drop-off counter to catch an early spot in the queue (along with 100 more people) - or not, and stand in that queue for ages. The same queue will translate into the security queue and lead to more waiting. <b><i>Sigh.</i></b></p>
-    <p>So one night at 3am, before a family flight, I decided to try my luck at guessing the drop-off counter. There were two screens listing departure flights and ours wasn't assigned to any gate range yet. First, I noticed that one screen had a lot of random destinations and carriers (so charters), while the other had a few established airlines. The established side used exactly three gate ranges. There was no clear pattern related to destinations, however, I noticed that one gate range had only airlines that originated from German-speaking countries. We were flying Austrian, so I decided to trust that signal and check my prediction. I walked our family over to one of the counters in the range and they confirmed my theory - those were the Lufthansa Group drop-offs. We were first in queue, got through security fast, and enjoyed an extra hour in the lounge instead of standing around for ages. <b><i>Chef's kiss.</i></b></p>
+    <p>If you ever arrived early at an airport and found that your luggage drop-off counter wasn't on the board yet, you definitely know <b>"the sigh"</b>. You realize that you have to stand around and keep glancing at the departure screens, then you have to rush to the drop-off counter to catch an early spot in the queue (along with 100 more people) - or not, and stand in that queue for ages. The same queue will translate into the security queue and lead to more waiting. <b><i>Sigh.</i></b></p>
+    <p>So one night at 3 am, before a family flight, I decided to try my luck at guessing the drop-off counter. There were two screens listing departure flights and ours wasn't assigned to any counter range yet. First, I noticed that one screen had a lot of random destinations and carriers (so charters), while the other had a few established airlines. The established side used exactly three counter ranges. There was no clear pattern related to destinations, however, I noticed that one counter range had only airlines that originated from German-speaking countries. We were flying Austrian, so I decided to trust that signal and check my prediction. I walked our family over to one of the counters in the range and they confirmed my theory - those were the Lufthansa Group drop-offs. We were first in queue, got through security fast, and enjoyed an extra hour in the lounge instead of standing around for ages. <b><i>Chef's kiss.</i></b></p>
     <p class="load"><span class="lab">Recipe</span><span class="fact">a bored brain and sheer disdain for queues</span></p>
   </section>
 
